@@ -22,7 +22,7 @@ Etter at man har hentet Maskinporten-token med Maskinporten-klienten, anbefaler 
 
 Selve registreringen av systemet gjøres med en POST til `https://platform.tt02.altinn.no/authentication/api/v1/systemregister/vendor` hvor man bruker Altinn-tokenet for å autentisere seg. Se API-dokumentasjonen til Altinn [her](https://docs.altinn.studio/nb/api/authentication/spec/#/SystemRegister/post_systemregister_vendor).
 
-I POST-requesten spesifiserer man hvilke rettigheter systemet trenger for å fungere. For Nav sitt Nav sitt API for sykefraværsdokumenter så spesifiserer man `access` til ressursene 
+I POST-requesten spesifiserer man hvilke rettigheter systemet trenger for å fungere. For Nav sitt API for sykefraværsdokumenter så spesifiserer man `access` til ressursene 
 * `nav_syfo_dialogmote` (Hent dokumenter angående dialogmøter)
 * `nav_syfo_oppfolgingsplan` (Hent dokumenter angående oppfølgingsplan)
 
