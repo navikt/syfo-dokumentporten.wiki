@@ -203,4 +203,4 @@ Sjekk at testpersonene er opprettet som forventet.
 - Gå til [Ditt sykefravær](https://www.ekstern.dev.nav.no/syk/sykefravaer)
 - Logg inn med “TestID på høyt nivå” og legg inn fødselsnummer for den sykmeldte du har opprettet i Dolly.
 - Finn sykmeldingen, fyll ut eventuelle egenmeldingsdager, velg riktig arbeidsgiver og send sykmeldingen
-- Ta kontakt med oss på [nav.it.team.esyfo@nav.no](mailto:nav.it.team.esyfo@nav.no) Så hjleper vi til med å opprette en oppfølgingsplan for den sykmeldte slik at det blir sendt til Dialogporten.
+- Ta kontakt med oss på [nav.it.team.esyfo@nav.no](mailto:nav.it.team.esyfo@nav.no) Så hjelper vi til med å opprette en oppfølgingsplan for den sykmeldte slik at det blir sendt til Dialogporten.
