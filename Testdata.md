@@ -145,7 +145,6 @@ Nå kan du opprette testpersoner som sykmeldte:
 
 I neste skjermbilde må du angi egenskaper for testpersonene. De tre obligatoriske feltene er:
 - Arbeidsforhold (Aa-register) – “Har arbeidsforhold”
-- A-ordningen (Inntektstub) – “Har inntekt”
 - Ny sykmelding – kryss av under «Sykdom og skade»
 
 
