@@ -186,5 +186,5 @@ Sjekk at testpersonene er opprettet som forventet.
 - Gå til [Ditt sykefravær](https://www.ekstern.dev.nav.no/syk/sykefravaer)
 - Logg inn med “TestID på høyt nivå” og legg inn fødselsnummer for den sykmeldte du har opprettet i Dolly.
 - Finn sykmeldingen, fyll ut eventuelle egenmeldingsdager, velg riktig arbeidsgiver og send sykmeldingen
-- Hvis du ikke fikk spørsmål om nærmeste leder, må du logge inn på Altinn innboks i [tt02](https://af.tt.altinn.no/), som daglig leder for virksomheten. Finn underenheten hvor den sykmeldte er ansatt og naviger til meldingen "...er sykmeldt og har behov for å bli tildelt nærmeste leder". Følg lenken til skjemaet og fyll ut
+- Hvis du ikke fikk spørsmål om nærmeste leder, må du logge inn på Altinn innboks i [tt02](https://af.tt.altinn.no/), som daglig leder for virksomheten. Finn underenheten hvor den sykmeldte er ansatt og naviger til meldingen "...er sykmeldt og har behov for å bli tildelt nærmeste leder". Det kan ta opptil 5 minutter før denne meldingen dukker opp. Følg lenken til skjemaet i dialogen, og fyll ut.
 - Når nærmeste leder er registrert ta kontakt med oss på [nav.it.team.esyfo@nav.no](mailto:nav.it.team.esyfo@nav.no) Så hjelper vi til med å opprette en oppfølgingsplan for den sykmeldte slik at det blir sendt til Dialogporten. Husk å sende med med fnr på leder og sykmeldt.
