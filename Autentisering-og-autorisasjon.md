@@ -8,7 +8,7 @@ Alle disse tre stegene må utføres før et lønns- og personalsystem kan gjøre
 ## 1. Registrer systemet i Altinn
 Dette gjøres én gang per nye lønns- og personalsystem og kan derfor være enklest å gjøre fra Postman, CURL eller liknende.
 
-For å få lov til å registrere et system i Altinn må man autentisere seg med et Maskinporten-token for scopet `altinn:authentication/systemregister.write`. For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no).
+For å få lov til å registrere et system i Altinn må man autentisere seg med et Maskinporten-token for scopet `altinn:authentication/systemregister.write`. For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no). Dette gjelder også andre scopes som `altinn:authentication/systemuser.request.write` og `altinn:authentication/systemuser.request.read`.
 
 For å hente et Maskinporten-token for `altinn:authentication/systemregister.write`-scopet trenger man først en Maskinporten-klient. I testmiljøet kan dette opprettes gjennom å logge inn på https://sjolvbetjening.test.samarbeid.digdir.no (velg "Med syntetisk organisasjon", logg inn med din personlige BankID-bruker) og opprette en klient med de scopene man trenger.
 
