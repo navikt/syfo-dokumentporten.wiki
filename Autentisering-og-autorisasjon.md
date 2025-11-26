@@ -153,3 +153,6 @@ For å hente et Maskinporten-token for systembrukeren, må man legge til en ekst
 
 > [!IMPORTANT]
 > API-et for sykefraværsdokumenter godtar **kun** tokens med nøyaktig scope `nav:syfo/arkivporten`. Tokens med andre eller flere scopes avvises.
+
+Man trenger ikke å bli tildelt tilgang til dette scope av Nav for å bruke det med Systembruker, selv om advarselen i grensesnittet på selvbetjening hos Maskinporten indikerer noe annet. 
+<img width="1143" height="626" alt="maskinporten-scopes-mangler-tilgang" src="https://github.com/user-attachments/assets/5842ee6a-4c8d-4b46-bfce-15bde1501695" />
