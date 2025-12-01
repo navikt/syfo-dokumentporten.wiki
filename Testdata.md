@@ -166,6 +166,7 @@ Under «Arbeidsforhold» angir du organisasjonsnummeret til underenheten der den
 Deretter går du til seksjonen for sykmelding:
 
 Legg inn en eller flere perioder som sykmeldingen gjelder for.
+For å kunne opprette oppfølgingsplaner eller dialogmøter må testpersonen være aktivt sykmeldt, altså sykmeldt per idag.
 
 Klikk på "Videre"
 
@@ -177,6 +178,8 @@ Velg miljøene Q1 og Q2, og klikk «Opprett».
 
 
 Sjekk at testpersonene er opprettet som forventet.
+ 
+For å kunne opprette oppfølgingsplaner eller dialogmøter må det også være en nærmeste leder for sykmeldte. Det enkleste her er nok å bare bruke daglig leder til dette. Ønsker man å bruke en annen må det opprettes en egen testperson med ansettelsesforhold i samme bedrift for dette.
 
 
 
