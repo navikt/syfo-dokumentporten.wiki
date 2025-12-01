@@ -5,7 +5,7 @@ For å komme i gang med å søke etter og hente dialoger fra Dialogportens API-e
 ## Struktur på dialogen for dokumenter
 Her er et eksempel på en typisk dialog (per 21.11.25), som inneholder lenke til et dokument (oppfølgingsplan) for den sykmeldte.:
 Strukturen vil være lik for andre typer dokumenter som sendes gjennom Dialogporten, feks dialogmøter.
-Alle dokumenter ligger i `transmission -> attachments -> urls`. `extendedType` sier noe om hvilken type dokument det er snakk om. Gyldige typer er `OPPFOLGINGSPLAN` og `DIALOGMOTE`
+Alle dokumenter ligger i `transmission -> attachments -> urls`. Som systembruker skal man kun hente url'er som har `consumerType` "Api". `extendedType` sier noe om hvilken type dokument det er snakk om. Gyldige typer er `OPPFOLGINGSPLAN` og `DIALOGMOTE`. Hver transmission har en `externalReference`, som inneholder en unik id for dokumentet.
 ```
 {
   "id": "019aa5e1-b799-71de-903e-4de0cdeb631e",
