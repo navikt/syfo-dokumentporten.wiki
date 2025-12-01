@@ -137,9 +137,7 @@ Nå kan du opprette testpersoner som sykmeldte:
 
 
 
-
-
-<img width="989" height="812" alt="Skjermbilde 2025-10-13 kl  13 57 04" src="https://github.com/user-attachments/assets/9cf82396-1097-486d-b607-0dd9358a8637" />
+<img width="831" height="1103" alt="Skjermbilde 2025-12-01 kl  10 59 37" src="https://github.com/user-attachments/assets/ee30ae8a-7bf9-4562-b688-396916e7c107" />
 
 
 
