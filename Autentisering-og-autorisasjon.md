@@ -13,10 +13,10 @@ For å få lov til å registrere et system i Altinn må man autentisere seg med 
 For å hente et Maskinporten-token for `altinn:authentication/systemregister.write`-scopet trenger man først en Maskinporten-klient. I testmiljøet kan dette opprettes gjennom å logge inn på https://sjolvbetjening.test.samarbeid.digdir.no (velg "Med syntetisk organisasjon", logg inn med din personlige BankID-bruker) og opprette en klient med de scopene man trenger. Mer informasjon om hvordan man oppretter en klient og henter Maskinporten-token finnes hos [Altinn](https://docs.altinn.studio/nb/authorization/getting-started/maskinportenclient).
 
 > [!TIP]
-> Vi anbefaler å legge til alle de scopene man vil trenge når man først oppretter en Maskinporten-klient: `altinn:authentication/systemregister.write`, `altinn:authentication/systemuser.request.write`, `altinn:authentication/systemuser.request.read`, `nav:syfo/arkivporten`, `altinn:events.subscribe` og `digdir:dialogporten`.
+> Vi anbefaler å legge til alle de scopene man vil trenge når man først oppretter en Maskinporten-klient: `altinn:authentication/systemregister.write`, `altinn:authentication/systemuser.request.write`, `altinn:authentication/systemuser.request.read`, `nav:syfo/dokumentporten`, `altinn:events.subscribe` og `digdir:dialogporten`.
 
 > [!TIP]
-> Huk av `Tilgjengelig for alle` for å finne scopet `nav:syfo/arkivporten` i selvbetjeningsportalen til Altinn.
+> Huk av `Tilgjengelig for alle` for å finne scopet `nav:syfo/dokumentporten` i selvbetjeningsportalen til Altinn.
 
 Etter at man har hentet Maskinporten-token med Maskinporten-klienten, anbefaler vi å veksle dette inn til et Altinn-token med GET til `https://platform.tt02.altinn.no/authentication/api/v1/exchange/maskinporten`. Vår erfaring er at denne vekslingen er nødvendig for å utføre deler av operasjonene mot Altinn beskrevet i denne guiden, mens andre deler klarer seg med Maskinporten-tokenet. Kall mot Nav sitt API for sykefraværsdokumenter krever et Maskinporten-token, som _ikke_ er vekslet til et Altinn-token.
 
@@ -149,10 +149,10 @@ Eksempel-request for opprettelse av systembrukerforespørsel i Nav sitt test-LPS
 ## 3. Autentiser med systembrukeren til sluttbrukeren
 Dette gjøres hver gang man vil gjøre kall til Nav sitt API for sykefraværsdokumenter (hvis man allerede har et gyldig systembrukertoken for sluttbrukeren man handler på vegne av, kan man bruke det helt til det utløper).
 
-For å hente et Maskinporten-token for systembrukeren, må man legge til en ekstra systembruker-claim når man henter tokenet med Maskinporten-klienten. Les mer om Maskinporten-token for systembruker i Digdir sin dokumentasjon [her](https://docs.digdir.no/docs/Maskinporten/maskinporten_func_systembruker). For å kunne kalle APIet for sykefraværsdokumenter må man hente ut token for scopet `nav:syfo/arkivporten`.
+For å hente et Maskinporten-token for systembrukeren, må man legge til en ekstra systembruker-claim når man henter tokenet med Maskinporten-klienten. Les mer om Maskinporten-token for systembruker i Digdir sin dokumentasjon [her](https://docs.digdir.no/docs/Maskinporten/maskinporten_func_systembruker). For å kunne kalle APIet for sykefraværsdokumenter må man hente ut token for scopet `nav:syfo/dokumentporten`.
 
 > [!IMPORTANT]
-> API-et for sykefraværsdokumenter godtar **kun** tokens med nøyaktig scope `nav:syfo/arkivporten`. Tokens med andre eller flere scopes avvises.
+> API-et for sykefraværsdokumenter godtar **kun** tokens med nøyaktig scope `nav:syfo/dokumentporten`. Tokens med andre eller flere scopes avvises.
 
 Man trenger ikke å bli tildelt tilgang til dette scope av Nav for å bruke det med Systembruker, selv om advarselen i grensesnittet på selvbetjening hos Maskinporten indikerer noe annet. 
 <img width="1143" height="626" alt="maskinporten-scopes-mangler-tilgang" src="https://github.com/user-attachments/assets/5842ee6a-4c8d-4b46-bfce-15bde1501695" />
