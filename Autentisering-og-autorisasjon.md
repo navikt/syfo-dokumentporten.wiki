@@ -143,6 +143,10 @@ Eksempel-request for opprettelse av systembrukerforespørsel i Nav sitt test-LPS
       ]
     }
   ],
+  "accessPackages": [
+    {
+      "urn": "urn:altinn:accesspackage:sykefravaer-personopplysninger-saerlig-kategori"
+    }
 }
 ```
 
