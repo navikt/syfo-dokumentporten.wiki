@@ -81,6 +81,11 @@ Eksempel-request for registrering av system:
   ],
   "clientId": [
     "{{clientId}}"
+  ],
+  "accessPackages": [
+    {
+      "urn": "urn:altinn:accesspackage:sykefravaer-personopplysninger-saerlig-kategori"
+    }
   ]
 }
 ```
@@ -147,6 +152,7 @@ Eksempel-request for opprettelse av systembrukerforespørsel i Nav sitt test-LPS
     {
       "urn": "urn:altinn:accesspackage:sykefravaer-personopplysninger-saerlig-kategori"
     }
+  ]
 }
 ```
 
